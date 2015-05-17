@@ -1,6 +1,6 @@
 Here is some output of the freezer simulation with annotations pointing out some interesting aspects of the dynamics. The command line to produce this output was
 
-   freezer -fahrenheit -format TSV -time 5d
+    `freezer -fahrenheit -format TSV -time 5d`
 
 This only shows three and a half days of simulation time, but the simulation can extend for arbitrarily long periods.
 

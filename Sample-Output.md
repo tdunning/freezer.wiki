@@ -4,7 +4,7 @@ Here is some output of the freezer simulation with annotations pointing out some
 
 This only shows three and a half days of simulation time, but the simulation can extend for arbitrarily long periods.
 
-![Sample output](https://dl.dropboxusercontent.com/u/36863361/freezer-example.png)
+![Sample output]](https://github.com/user-attachments/assets/307fadae-a2c1-400f-a1a0-3a51c3e8004d)
 
 The data produced is in tab-delimited form and has three fields.  Here is the beginning of the data shown above
 
